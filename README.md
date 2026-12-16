@@ -88,7 +88,7 @@ This project is being developed collaboratively by a team of three members.
 Clone the repository:
 
 ```bash
-git clone 
+git clone https://github.com/somyalakhera0508-ship-it/ECommerce-delivery
 cd ECommerce-delivery
 ```
 
