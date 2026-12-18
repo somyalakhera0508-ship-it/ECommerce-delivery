@@ -17,8 +17,8 @@ FILES = {
     "orders_full": DATA_DIR / "orders_full.csv",
     "delivery_preds": DATA_DIR / "test_delivery_predictions.csv",
     "review_preds": DATA_DIR / "test_review_predictions.csv",
-    "days_results": DATA_DIR / "days_results.csv",      # optional (model comparison)
-    "review_results": DATA_DIR / "review_results.csv",  # optional (model comparison)
+    "days_results": DATA_DIR / "days_results.csv",      
+    "review_results": DATA_DIR / "review_results.csv",  
 }
 REQUIRED = ["orders_full", "delivery_preds", "review_preds"]
 

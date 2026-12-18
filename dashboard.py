@@ -7,8 +7,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 st.set_page_config(page_title="Olist Delivery & Review Intelligence", page_icon="📦", layout="wide")
 
-import data_loader as dl  # noqa: E402
-import ui  # noqa: E402
+import data_loader as dl  
+import ui  
 from views import overview, regression, classification, states, categories, sellers, years, predict  # noqa: E402
 
 PAGES = {
